@@ -1,0 +1,27 @@
+# Compiled programs
+recommender_demo
+recommender_seq
+recommender_omp
+*.exe
+*.o
+
+# Dependencies and environment files
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Generated output
+recommendations_*.txt
+dist/
+__pycache__/
+
+# Datasets (large + licence)
+ratings*.dat
+movies.dat
+users.dat
+ml-1m/
+
+# Operating system files
+.DS_Store
+Thumbs.db
